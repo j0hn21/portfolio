@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="John Thomas — Data Engineer portfolio" />
+    <meta name="theme-color" content="#0b1016" />
     <title>John Thomas | Data Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,13 +15,18 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="noise" aria-hidden="true"></div>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
     <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Back to top"><span>JT</span></a>
+      <a class="brand" href="#top" aria-label="John Thomas, home">JT<span>.</span></a>
       <div class="nav-links">
+        <a class="active" href="#top">Home</a>
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </div>
       <a
         class="nav-resume"
@@ -33,152 +39,153 @@
     <main id="top">
       <section class="hero section-shell">
         <div class="hero-copy reveal">
-          <p class="eyebrow">
-            <span class="status-dot"></span> Available for data engineering
-            roles
-          </p>
-          <h1>Data that moves<br /><em>at scale.</em></h1>
+          <p class="eyebrow"><span>&gt;</span> hello, world!</p>
+          <h1>John Thomas</h1>
+          <p class="hero-role">Data Engineer<span class="cursor">_</span></p>
           <p class="hero-lede">
-            I’m John Thomas, a Data Engineer building reliable pipelines,
-            streaming APIs, and lakehouse systems that turn high-volume data
-            into useful insight.
+            I build reliable data pipelines, streaming APIs, and lakehouse
+            systems that turn high-volume data into useful insight.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects"
-              >Explore my work <span>↓</span></a
+              >View projects <span>↘</span></a
             >
-            <a class="text-link" href="mailto:ajayjohn707@gmail.com"
-              >Let’s talk <span>↗</span></a
+            <a
+              class="button button-outline"
+              href="assets/John_Thomas_Data_Engineer_Resume.pdf"
+              download
+              >Download resume <span>↓</span></a
             >
           </div>
-        </div>
-        <div
-          class="hero-visual reveal"
-          aria-label="Data engineering technology visualization"
-        >
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="data-core portrait-wrap">
-            <div class="portrait-frame">
-              <img
-                src="assets/Cheerful Developer Workspace Illustration.png"
-                alt="John Thomas working in his developer workspace"
-              />
-            </div>
-            <div class="portrait-caption"><span></span> Kochi, India</div>
+          <div class="hero-meta">
+            <span><i class="status-dot"></i> Available for opportunities</span>
+            <span>Kochi, India</span>
           </div>
-          <div class="tech-chip chip-one">PYSPARK</div>
-          <div class="tech-chip chip-two">AIRFLOW</div>
-          <div class="tech-chip chip-three">FASTAPI</div>
-          <div class="tech-chip chip-four">ICEBERG</div>
         </div>
-      </section>
 
-      <section
-        class="metrics section-shell reveal"
-        aria-label="Career highlights"
-      >
-        <article><strong>3+</strong><span>Years of experience</span></article>
-        <article><strong>10M+</strong><span>Records processed</span></article>
-        <article><strong>70%</strong><span>Peak memory reduced</span></article>
-        <article><strong>90%+</strong><span>Test coverage</span></article>
+        <div class="hero-visual reveal" aria-label="Developer profile">
+          <div class="profile-halo"></div>
+          <div class="portrait-frame">
+            <img
+              src="assets/Cheerful Developer Workspace Illustration.png"
+              alt="Illustration of John Thomas working in his developer workspace"
+            />
+          </div>
+          <div class="terminal-card">
+            <div class="terminal-bar">
+              <span class="terminal-dots"><i></i><i></i><i></i></span>
+              <span>john@portfolio: ~</span>
+              <span class="terminal-live">● online</span>
+            </div>
+            <div class="terminal-content">
+              <p><span>$</span> system_status --check</p>
+              <p class="terminal-success">✓ Building data pipelines</p>
+              <p class="terminal-success">✓ Streaming at scale</p>
+              <p class="terminal-success">✓ Making data useful</p>
+              <p class="terminal-prompt"><span>$</span> <b>_</b></p>
+            </div>
+          </div>
+          <span class="float-tag tag-python">PYTHON</span>
+          <span class="float-tag tag-spark">PYSPARK</span>
+        </div>
       </section>
 
       <section class="about section-shell" id="about">
         <div class="section-heading reveal">
-          <p>01 / About</p>
-          <h2>Engineering data systems<br />that stay <em>reliable.</em></h2>
+          <p class="section-kicker">// 01 — ABOUT ME</p>
+          <h2>Turning data into<br /><em>dependable systems.</em></h2>
         </div>
         <div class="about-grid">
           <p class="about-lead reveal">
             I specialize in end-to-end data engineering—from real-time ingestion
-            and orchestration to secure APIs and cloud storage.
+            and orchestration to secure APIs and cloud storage. I care about
+            building systems that are dependable, maintainable, and ready for
+            production.
           </p>
-          <div class="skills reveal">
-            <div class="skill-group">
-              <h3>Data</h3>
-              <p>PySpark · Airflow · NiFi · Iceberg · PyArrow · Pytest</p>
-            </div>
-            <div class="skill-group">
-              <h3>Development</h3>
-              <p>Python · SQL · FastAPI · Django · Flask · REST · GraphQL</p>
-            </div>
-            <div class="skill-group">
-              <h3>Cloud & DevOps</h3>
-              <p>
-                AWS S3 · Azure Blob · Docker · Kubernetes · Jenkins · ArgoCD
-              </p>
-            </div>
+          <div class="metrics reveal" aria-label="Career highlights">
+            <article><strong>3<span>+</span></strong><small>Years of experience</small></article>
+            <article><strong>10M<span>+</span></strong><small>Records processed</small></article>
+            <article><strong>70<span>%</span></strong><small>Peak memory reduced</small></article>
+            <article><strong>90<span>%+</span></strong><small>Test coverage</small></article>
           </div>
         </div>
       </section>
 
-      <section class="experience" id="experience">
-        <div class="section-shell">
-          <div class="section-heading reveal">
-            <p>02 / Experience</p>
-            <h2>Building at <em>production scale.</em></h2>
-          </div>
-          <div class="timeline">
-            <article class="timeline-item reveal">
-              <div class="timeline-meta">
-                <span>2025 — Present</span><span>02</span>
-              </div>
-              <div class="timeline-content">
-                <h3>Data Engineer</h3>
-                <p class="company">Prevalent AI · Kakkanad, India</p>
-                <ul>
-                  <li>
-                    Designed large-scale ETL/ELT pipelines across multiple data
-                    sources with 100% schema consistency.
-                  </li>
-                  <li>
-                    Built a FastAPI streaming export service delivering 10M+
-                    records while reducing peak memory use by ~70%.
-                  </li>
-                  <li>
-                    Maintained Airflow, NiFi, Iceberg, AWS S3, Azure Blob,
-                    Jenkins and ArgoCD workflows.
-                  </li>
-                </ul>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-meta">
-                <span>2023 — 2025</span><span>01</span>
-              </div>
-              <div class="timeline-content">
-                <h3>Junior Data Engineer</h3>
-                <p class="company">Prevalent AI · Kakkanad, India</p>
-                <ul>
-                  <li>
-                    Developed a Django Config Manager API, improving response
-                    time by 35% through caching and query optimization.
-                  </li>
-                  <li>
-                    Optimized PySpark pipelines with custom Python UDFs and
-                    supported REST API development.
-                  </li>
-                </ul>
-              </div>
-            </article>
+      <section class="experience section-shell" id="experience">
+        <div class="section-heading reveal">
+          <p class="section-kicker">// 02 — EXPERIENCE</p>
+          <h2>Building for<br /><em>production scale.</em></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>2025 — Present</span><span class="timeline-number">02</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Data Engineer</h3>
+              <p class="company">Prevalent AI <span>·</span> Kakkanad, India</p>
+              <ul>
+                <li>
+                  Designed large-scale ETL/ELT pipelines across multiple data
+                  sources with 100% schema consistency.
+                </li>
+                <li>
+                  Built a FastAPI streaming export service delivering 10M+
+                  records while reducing peak memory use by ~70%.
+                </li>
+                <li>
+                  Maintained Airflow, NiFi, Iceberg, AWS S3, Azure Blob,
+                  Jenkins, and ArgoCD workflows.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>2023 — 2025</span><span class="timeline-number">01</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Junior Data Engineer</h3>
+              <p class="company">Prevalent AI <span>·</span> Kakkanad, India</p>
+              <ul>
+                <li>
+                  Developed a Django Config Manager API, improving response
+                  time by 35% through caching and query optimization.
+                </li>
+                <li>
+                  Optimized PySpark pipelines with custom Python UDFs and
+                  supported REST API development.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="recognition reveal">
+          <span class="award-mark">✦</span>
+          <div>
+            <p class="section-kicker">// RECOGNITION</p>
+            <h3>KaPAI Award</h3>
+            <p>Memento of Appreciation for Inquisitiveness at Work</p>
           </div>
         </div>
       </section>
 
       <section class="projects section-shell" id="projects">
         <div class="section-heading reveal">
-          <p>03 / Selected work</p>
-          <h2>Systems with <em>measurable impact.</em></h2>
+          <p class="section-kicker">// 03 — SELECTED WORK</p>
+          <h2>Key <em>projects.</em></h2>
         </div>
         <div class="project-grid">
           <article class="project-card project-featured reveal">
-            <div class="project-number">01</div>
             <div class="project-visual streaming-visual">
-              <div class="stream-row"></div>
-              <div class="stream-row"></div>
-              <div class="stream-row"></div>
-              <div class="stream-badge">10M+<small>rows</small></div>
+              <span class="project-number">01 / EXPORT SERVICE</span>
+              <div class="stream-code">
+                <span>export_stream(</span>
+                <span class="code-indent">format=<b>"csv"</b>,</span>
+                <span class="code-indent">batch_size=<b>10_000</b></span>
+                <span>) <i>→ 10M+ rows</i></span>
+              </div>
+              <div class="stream-bars"><i></i><i></i><i></i><i></i><i></i></div>
             </div>
             <div class="project-info">
               <p class="project-tags">FASTAPI · PYARROW · PANDAS</p>
@@ -190,14 +197,14 @@
             </div>
           </article>
           <article class="project-card reveal">
-            <div class="project-number">02</div>
             <div class="project-visual graph-visual">
-              <div class="node n1"></div>
-              <div class="node n2"></div>
-              <div class="node n3"></div>
-              <div class="node n4"></div>
-              <div class="node n5"></div>
-              <div class="node n6"></div>
+              <span class="project-number">02 / LAKEHOUSE</span>
+              <div class="graph-lines"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="node n1">DAG</div>
+              <div class="node n2">ICE</div>
+              <div class="node n3">SQL</div>
+              <div class="node n4">ETL</div>
+              <div class="node n5">API</div>
             </div>
             <div class="project-info">
               <p class="project-tags">AIRFLOW · ICEBERG · PUPPYGRAPH</p>
@@ -209,8 +216,8 @@
             </div>
           </article>
           <article class="project-card reveal">
-            <div class="project-number">03</div>
             <div class="project-visual nifi-visual">
+              <span class="project-number">03 / INGESTION</span>
               <div class="flow-line"></div>
               <div class="flow-node">API</div>
               <div class="flow-node">NIFI</div>
@@ -228,37 +235,66 @@
         </div>
       </section>
 
-      <section class="recognition section-shell reveal">
-        <p>Recognition</p>
-        <div>
-          <span class="award-mark">✦</span>
-          <h2>KaPAI Award</h2>
-          <p>Memento of Appreciation for Inquisitiveness at Work</p>
+      <section class="skills section-shell" id="skills">
+        <div class="section-heading reveal">
+          <p class="section-kicker">// 04 — TOOLKIT</p>
+          <h2>Technical <em>skills.</em></h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <h3>Languages</h3>
+            <div class="skill-tags"><span>Python</span><span>SQL</span></div>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Data engineering</h3>
+            <div class="skill-tags">
+              <span>Apache Airflow</span><span>Apache NiFi</span><span>Apache Iceberg</span>
+              <span>PySpark</span><span>PyArrow</span><span>Pytest</span>
+            </div>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Frameworks & APIs</h3>
+            <div class="skill-tags">
+              <span>FastAPI</span><span>Django</span><span>Flask</span>
+              <span>REST APIs</span><span>GraphQL</span>
+            </div>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Cloud & DevOps</h3>
+            <div class="skill-tags">
+              <span>AWS S3</span><span>Azure Blob</span><span>Docker</span>
+              <span>Kubernetes</span><span>Jenkins</span><span>ArgoCD</span>
+            </div>
+          </article>
         </div>
       </section>
     </main>
 
-    <footer>
+    <footer id="contact">
       <div class="footer-shell">
-        <div>
-          <p class="eyebrow">Have a project in mind?</p>
-          <h2>Let’s build something<br /><em>data-driven.</em></h2>
+        <div class="footer-main">
+          <div>
+            <p class="section-kicker">// 05 — GET IN TOUCH</p>
+            <h2>Let’s build<br /><em>something useful.</em></h2>
+          </div>
+          <a class="footer-email" href="mailto:ajayjohn707@gmail.com"
+            >ajayjohn707@gmail.com <span>↗</span></a
+          >
         </div>
-        <a class="footer-email" href="mailto:ajayjohn707@gmail.com"
-          >ajayjohn707@gmail.com <span>↗</span></a
-        >
         <div class="footer-bottom">
           <span>© 2026 John Thomas</span>
           <div>
             <a href="https://github.com/j0hn21" target="_blank" rel="noreferrer"
               >GitHub ↗</a
-            ><a
+            >
+            <a
               href="https://linkedin.com/in/john-thomas-a41831251"
               target="_blank"
               rel="noreferrer"
               >LinkedIn ↗</a
             >
           </div>
+          <a class="back-to-top" href="#top">Back to top ↑</a>
         </div>
       </div>
     </footer>
